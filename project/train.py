@@ -27,10 +27,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", type=str, default="data")
     ap.add_argument("--train-csv", type=str, default="data/train.csv")
-    ap.add_argument("--epochs", type=int, default=30)
+    ap.add_argument("--epochs", type=int, default=80)
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--img-size", type=int, default=224)
-    ap.add_argument("--lr", type=float, default=1e-3)
+    ap.add_argument("--lr", type=float, default=5e-4)
     ap.add_argument("--val-frac", type=float, default=0.2)
     ap.add_argument("--num-workers", type=int, default=0)  # macOS: start with 0
     args = ap.parse_args()
